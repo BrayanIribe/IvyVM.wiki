@@ -1,5 +1,3 @@
-# How it works
-
 IvyVM emulates a primitive computer with a CPU that do simple operations. If you know **nothing** of assembly, I'd suggest you to take a look to this [book](https://en.wikibooks.org/wiki/X86_Disassembly).
 
 The VM runs at the most lower level of a computer. There is not any operating system, **no memory pagination, memory permissions, drivers, kernel, etc**. Just only instructions that are executed by the CPU in raw.
