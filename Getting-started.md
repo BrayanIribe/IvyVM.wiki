@@ -1,5 +1,3 @@
-# Getting started
-
 Thanks for getting interested with my project. You can use it by two ways:
 
 ## Compiling IvyVM
