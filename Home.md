@@ -27,3 +27,30 @@ If you want to get syntax highlighting, you can add this snippet of root of sett
         "*.ivy": "cpp",
 }
 ```
+
+## How to use
+
+Spawn a command line window in binaries folder, you can grab one of the scripts of the scripts folder and paste it in the folder. In this example we're going to use **hello-world.ivy**.
+
+```bash
+> IvyVM hello-world.ivy
+```
+
+The following will show a MessageBox with the Hello World message.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/520683/65396276-add8b880-dd59-11e9-93a2-75d397e831f4.png" alt="MessageBox"/>
+</p>
+
+If you use the **--verbose** argument you can see instruction execution.
+
+```bash
+> IvyVM hello-world.ivy --verbose
+```
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/520683/65396294-d3fe5880-dd59-11e9-8ede-8f91cb1c6b13.png" alt="MessageBox"/>
+</p>
+
+The VM printed every instruction in mnemonic.
+Feel free to go to the next chapter!
