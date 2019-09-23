@@ -53,4 +53,4 @@ If you use the **--verbose** argument you can see instruction execution.
 </p>
 
 The VM printed every instruction in mnemonic.
-Feel free to go to the next chapter!
+Feel free to go to the next page!
