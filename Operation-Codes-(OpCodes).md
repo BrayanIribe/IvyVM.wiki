@@ -197,18 +197,17 @@ Show a native WinAPI MessageBoxA.
 Example:
 
 ```cpp
-0001 01 0103 //Set AC to uType
-0002 03      //Push AC
-0003 01 0100 //Set AC = "lpCaption"
+0001 01 0100 //Set AC to uType
+0003 01 0101 //Set AC = "lpCaption"
 0004 03      //Push AC
-0005 01 0101 //Set AC = "lpText"
+0005 01 0102 //Set AC = "lpText"
 0006 03      //Push AC
 0007 53      //Call MessageBoxA
 0008 50      //Call Print
 
-0100 "lpCaption"
-0101 "lpText"
-0103 "MB_ICONEXCLAMATION|MB_YESNO"
+0100 "MB_ICONEXCLAMATION|MB_YESNO"
+0101 "lpCaption"
+0102 "lpText"
 ```
 
 The previous example shows a MessageBox. You can put in uType the params provided in [WinAPI MessageBox Function](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-messagebox?redirectedfrom=MSDN#6).
